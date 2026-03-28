@@ -1,0 +1,5 @@
+{
+  "name": "Ruleta de Lotería 25",
+  "description": "Una ruleta interactiva de 25 números con generador de bloques estilo lotería y bingo.",
+  "requestFramePermissions": []
+}
